@@ -1,3 +1,7 @@
+// Abigail Staples
+// Jan. 15, 2026
+// Simple program to practice pushing to github via VS
+
 #include <iostream>
 using namespace std;
 
